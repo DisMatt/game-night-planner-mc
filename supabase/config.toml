@@ -1,0 +1,4 @@
+project_id = "vlrvwmsenpohtjyuzspl"
+
+[functions.bgg-proxy]
+verify_jwt = false
